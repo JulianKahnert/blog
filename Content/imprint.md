@@ -4,7 +4,7 @@ title: Imprint
 description: Legal Documents
 ---
 
-## Information provided according to Sec. 5 German Telemedia Act (TMG):
+## Information according to § 5 German Digital Services Act (DDG):
 
 **Julian Kahnert**
 

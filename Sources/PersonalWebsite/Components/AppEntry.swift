@@ -38,7 +38,7 @@ extension AppEntry {
         AppEntry(
             name: "Roommate Albert",
             subtitle: nil,
-            platforms: "iPhone",
+            platforms: "iPhone · Open-source hobby project (MIT)",
             summary: "Finds your meter photos in the photo library, reads the value and suggests the reading. One tap confirms it.",
             iconPath: "/roommate/app-icon.png",
             colorClass: "app-roommate",
@@ -48,7 +48,7 @@ extension AppEntry {
         AppEntry(
             name: "CodeReview",
             subtitle: nil,
-            platforms: "Mac",
+            platforms: "Mac · Open-source hobby project (MIT)",
             summary: "Keyboard-first diff review. Read every hunk of your working tree or a pull request without touching the mouse.",
             iconPath: "/img/apps/codereview.svg",
             colorClass: "app-codereview",
