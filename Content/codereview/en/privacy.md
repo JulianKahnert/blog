@@ -1,5 +1,5 @@
 ---
-date: 2026-11-10 00:00
+date: 2026-12-01 00:00
 title: Privacy
 description: CodeReview
 ---
@@ -12,7 +12,7 @@ Julian Kahnert, Postfach 53 29, 26043 Oldenburg, Germany. All contact details ar
 
 ## Your code stays with you
 
-CodeReview is free and collects no data. It has no account, no tracking, no analytics, no telemetry, no advertising and no crash reporting of its own. It sends nothing to me or to any third party on its own.
+CodeReview has no account, no tracking, no analytics, no advertising and no crash reporting of its own. It sends nothing to me on its own.
 
 When you review a working tree, CodeReview reads the repository on your Mac and makes no network connection. Your marks, your recent reviews and the app's settings are stored on your Mac. If you turn on the optional local MCP server, it listens only on 127.0.0.1, which no other computer can reach.
 
@@ -27,6 +27,8 @@ Through this connection the app loads the pull requests you open or that are wai
 When you click the support address in Settings, or the offer to ask for a file type CodeReview does not color yet, the app opens an email to support@kahnert.me in your mail app. It fills in only the subject, which can name the file extension. Nothing is sent until you send that email yourself.
 
 I use your email only to answer your request and to improve the app, and delete it when it is no longer needed for that. The legal basis is Art. 6 (1) (b) GDPR, and Art. 6 (1) (f) GDPR for improving the app.
+
+**Older versions.** Version 1.0.0 showed a Kickstart Exchange banner on its start screen. Version 1.1.0 and later do not; update to stop this connection.
 
 ## Apple
 

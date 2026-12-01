@@ -1,5 +1,5 @@
 ---
-date: 2026-10-19 00:00
+date: 2026-12-01 00:00
 title: Privacy
 description: Roommate Albert
 ---
@@ -12,7 +12,7 @@ Julian Kahnert, Postfach 53 29, 26043 Oldenburg, Germany. All contact details ar
 
 ## Your data stays with you
 
-Roommate Albert is free and collects no data. It has no account, no tracking, no analytics, no advertising and no purchases. It sends nothing to me or to any third party on its own. Your meters, readings, tariffs and the photos stored with your readings live in a database on your device. If you are signed in to iCloud, the app keeps them in sync across your devices, as described under "iCloud sync" below.
+Roommate Albert has no account, no tracking, no analytics and no advertising. It sends nothing to me on its own. Your meters, readings, tariffs and the photos stored with your readings live in a database on your device. If you are signed in to iCloud, the app keeps them in sync across your devices, as described under "iCloud sync" below.
 
 - **Photo library:** with your permission, the app looks through your photos for pictures of your meters. Recognizing a meter and reading its value happen on your device, with Apple's Vision framework and, where available, Apple's on-device language model. Photos are not uploaded for recognition. The app may also search for new photos in the background while your device is charging. If a photo is stored in iCloud Photos only, your device downloads it from Apple to read it, as the Photos app would.
 - **Camera:** when you add a meter, you can take a photo of it so the app recognizes it in later photos. That photo is stored in the app's database.
@@ -49,6 +49,8 @@ When you tap "Contact Support" or "Report Recognition Error", the app prepares a
 "Report Recognition Error" also attaches the photo of the reading, without its location and other metadata.
 
 I use your email and its attachments only to answer your request and to improve the recognition, and delete them when they are no longer needed for that. The legal basis is Art. 6 (1) (b) GDPR, and Art. 6 (1) (f) GDPR for improving the app.
+
+**Older versions.** Versions before 2.3.0 offered a subscription and, without one, showed a Kickstart Exchange banner. Version 2.3.0 and later contain neither; update to stop these connections.
 
 ## Apple
 
